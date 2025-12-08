@@ -32,9 +32,6 @@ streamlit run food_estimator.py
 - General foods: Vision Transformer (ViT) fine-tuned on Food-101 ("nateraw/vit-base-food101").
 - Fruits/veggies fallback: VGG16 fine-tuned on Fruits-360 ("Adriana213/vgg16-fruit-classifier").
 
-## Screenshots
-(Insert images here, e.g., via GitHub: ![App Screenshot](path/to/screenshot.png))
-
 ## Acknowledgments
 - Hugging Face for models.
 - USDA and Open Food Facts for nutrition data.
