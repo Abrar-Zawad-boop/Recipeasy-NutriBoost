@@ -36,4 +36,4 @@ streamlit run food_estimator.py
 - Hugging Face for models.
 - USDA and Open Food Facts for nutrition data.
 
-License: MIT (or your choice).
+
